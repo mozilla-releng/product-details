@@ -4950,6 +4950,15 @@
             "product": "devedition",
             "version": "162.0b5"
         },
+        "devedition-163.0b1": {
+            "build_number": 2,
+            "category": "dev",
+            "date": "2026-12-07",
+            "description": null,
+            "is_security_driven": false,
+            "product": "devedition",
+            "version": "163.0b1"
+        },
         "devedition-54.0b11": {
             "build_number": 4,
             "category": "dev",
@@ -24902,6 +24911,15 @@
             "is_security_driven": false,
             "product": "firefox",
             "version": "162.0b5"
+        },
+        "firefox-163.0b1": {
+            "build_number": 2,
+            "category": "dev",
+            "date": "2026-12-07",
+            "description": null,
+            "is_security_driven": false,
+            "product": "firefox",
+            "version": "163.0b1"
         },
         "firefox-17.0": {
             "build_number": 1,

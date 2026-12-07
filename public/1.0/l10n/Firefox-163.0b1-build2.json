@@ -1,0 +1,316 @@
+{
+    "locales": {
+        "ach": {
+            "changeset": "7d8199c5ea371ef40b09d369eff9b7fb728cec2a"
+        },
+        "af": {
+            "changeset": "7d8199c5ea371ef40b09d369eff9b7fb728cec2a"
+        },
+        "an": {
+            "changeset": "7d8199c5ea371ef40b09d369eff9b7fb728cec2a"
+        },
+        "ar": {
+            "changeset": "7d8199c5ea371ef40b09d369eff9b7fb728cec2a"
+        },
+        "ast": {
+            "changeset": "7d8199c5ea371ef40b09d369eff9b7fb728cec2a"
+        },
+        "az": {
+            "changeset": "7d8199c5ea371ef40b09d369eff9b7fb728cec2a"
+        },
+        "be": {
+            "changeset": "7d8199c5ea371ef40b09d369eff9b7fb728cec2a"
+        },
+        "bg": {
+            "changeset": "7d8199c5ea371ef40b09d369eff9b7fb728cec2a"
+        },
+        "bn": {
+            "changeset": "7d8199c5ea371ef40b09d369eff9b7fb728cec2a"
+        },
+        "br": {
+            "changeset": "7d8199c5ea371ef40b09d369eff9b7fb728cec2a"
+        },
+        "bs": {
+            "changeset": "7d8199c5ea371ef40b09d369eff9b7fb728cec2a"
+        },
+        "ca": {
+            "changeset": "7d8199c5ea371ef40b09d369eff9b7fb728cec2a"
+        },
+        "ca-valencia": {
+            "changeset": "7d8199c5ea371ef40b09d369eff9b7fb728cec2a"
+        },
+        "cak": {
+            "changeset": "7d8199c5ea371ef40b09d369eff9b7fb728cec2a"
+        },
+        "cs": {
+            "changeset": "7d8199c5ea371ef40b09d369eff9b7fb728cec2a"
+        },
+        "cy": {
+            "changeset": "7d8199c5ea371ef40b09d369eff9b7fb728cec2a"
+        },
+        "da": {
+            "changeset": "7d8199c5ea371ef40b09d369eff9b7fb728cec2a"
+        },
+        "de": {
+            "changeset": "7d8199c5ea371ef40b09d369eff9b7fb728cec2a"
+        },
+        "dsb": {
+            "changeset": "7d8199c5ea371ef40b09d369eff9b7fb728cec2a"
+        },
+        "el": {
+            "changeset": "7d8199c5ea371ef40b09d369eff9b7fb728cec2a"
+        },
+        "en-CA": {
+            "changeset": "7d8199c5ea371ef40b09d369eff9b7fb728cec2a"
+        },
+        "en-GB": {
+            "changeset": "7d8199c5ea371ef40b09d369eff9b7fb728cec2a"
+        },
+        "eo": {
+            "changeset": "7d8199c5ea371ef40b09d369eff9b7fb728cec2a"
+        },
+        "es-AR": {
+            "changeset": "7d8199c5ea371ef40b09d369eff9b7fb728cec2a"
+        },
+        "es-CL": {
+            "changeset": "7d8199c5ea371ef40b09d369eff9b7fb728cec2a"
+        },
+        "es-ES": {
+            "changeset": "7d8199c5ea371ef40b09d369eff9b7fb728cec2a"
+        },
+        "es-MX": {
+            "changeset": "7d8199c5ea371ef40b09d369eff9b7fb728cec2a"
+        },
+        "et": {
+            "changeset": "7d8199c5ea371ef40b09d369eff9b7fb728cec2a"
+        },
+        "eu": {
+            "changeset": "7d8199c5ea371ef40b09d369eff9b7fb728cec2a"
+        },
+        "fa": {
+            "changeset": "7d8199c5ea371ef40b09d369eff9b7fb728cec2a"
+        },
+        "ff": {
+            "changeset": "7d8199c5ea371ef40b09d369eff9b7fb728cec2a"
+        },
+        "fi": {
+            "changeset": "7d8199c5ea371ef40b09d369eff9b7fb728cec2a"
+        },
+        "fr": {
+            "changeset": "7d8199c5ea371ef40b09d369eff9b7fb728cec2a"
+        },
+        "fur": {
+            "changeset": "7d8199c5ea371ef40b09d369eff9b7fb728cec2a"
+        },
+        "fy-NL": {
+            "changeset": "7d8199c5ea371ef40b09d369eff9b7fb728cec2a"
+        },
+        "ga-IE": {
+            "changeset": "7d8199c5ea371ef40b09d369eff9b7fb728cec2a"
+        },
+        "gd": {
+            "changeset": "7d8199c5ea371ef40b09d369eff9b7fb728cec2a"
+        },
+        "gl": {
+            "changeset": "7d8199c5ea371ef40b09d369eff9b7fb728cec2a"
+        },
+        "gn": {
+            "changeset": "7d8199c5ea371ef40b09d369eff9b7fb728cec2a"
+        },
+        "gu-IN": {
+            "changeset": "7d8199c5ea371ef40b09d369eff9b7fb728cec2a"
+        },
+        "he": {
+            "changeset": "7d8199c5ea371ef40b09d369eff9b7fb728cec2a"
+        },
+        "hi-IN": {
+            "changeset": "7d8199c5ea371ef40b09d369eff9b7fb728cec2a"
+        },
+        "hr": {
+            "changeset": "7d8199c5ea371ef40b09d369eff9b7fb728cec2a"
+        },
+        "hsb": {
+            "changeset": "7d8199c5ea371ef40b09d369eff9b7fb728cec2a"
+        },
+        "hu": {
+            "changeset": "7d8199c5ea371ef40b09d369eff9b7fb728cec2a"
+        },
+        "hy-AM": {
+            "changeset": "7d8199c5ea371ef40b09d369eff9b7fb728cec2a"
+        },
+        "ia": {
+            "changeset": "7d8199c5ea371ef40b09d369eff9b7fb728cec2a"
+        },
+        "id": {
+            "changeset": "7d8199c5ea371ef40b09d369eff9b7fb728cec2a"
+        },
+        "is": {
+            "changeset": "7d8199c5ea371ef40b09d369eff9b7fb728cec2a"
+        },
+        "it": {
+            "changeset": "7d8199c5ea371ef40b09d369eff9b7fb728cec2a"
+        },
+        "ja": {
+            "changeset": "7d8199c5ea371ef40b09d369eff9b7fb728cec2a"
+        },
+        "ja-JP-mac": {
+            "changeset": "7d8199c5ea371ef40b09d369eff9b7fb728cec2a"
+        },
+        "ka": {
+            "changeset": "7d8199c5ea371ef40b09d369eff9b7fb728cec2a"
+        },
+        "kab": {
+            "changeset": "7d8199c5ea371ef40b09d369eff9b7fb728cec2a"
+        },
+        "kk": {
+            "changeset": "7d8199c5ea371ef40b09d369eff9b7fb728cec2a"
+        },
+        "km": {
+            "changeset": "7d8199c5ea371ef40b09d369eff9b7fb728cec2a"
+        },
+        "kn": {
+            "changeset": "7d8199c5ea371ef40b09d369eff9b7fb728cec2a"
+        },
+        "ko": {
+            "changeset": "7d8199c5ea371ef40b09d369eff9b7fb728cec2a"
+        },
+        "lij": {
+            "changeset": "7d8199c5ea371ef40b09d369eff9b7fb728cec2a"
+        },
+        "lt": {
+            "changeset": "7d8199c5ea371ef40b09d369eff9b7fb728cec2a"
+        },
+        "lv": {
+            "changeset": "7d8199c5ea371ef40b09d369eff9b7fb728cec2a"
+        },
+        "mk": {
+            "changeset": "7d8199c5ea371ef40b09d369eff9b7fb728cec2a"
+        },
+        "mr": {
+            "changeset": "7d8199c5ea371ef40b09d369eff9b7fb728cec2a"
+        },
+        "ms": {
+            "changeset": "7d8199c5ea371ef40b09d369eff9b7fb728cec2a"
+        },
+        "my": {
+            "changeset": "7d8199c5ea371ef40b09d369eff9b7fb728cec2a"
+        },
+        "nb-NO": {
+            "changeset": "7d8199c5ea371ef40b09d369eff9b7fb728cec2a"
+        },
+        "ne-NP": {
+            "changeset": "7d8199c5ea371ef40b09d369eff9b7fb728cec2a"
+        },
+        "nl": {
+            "changeset": "7d8199c5ea371ef40b09d369eff9b7fb728cec2a"
+        },
+        "nn-NO": {
+            "changeset": "7d8199c5ea371ef40b09d369eff9b7fb728cec2a"
+        },
+        "oc": {
+            "changeset": "7d8199c5ea371ef40b09d369eff9b7fb728cec2a"
+        },
+        "pa-IN": {
+            "changeset": "7d8199c5ea371ef40b09d369eff9b7fb728cec2a"
+        },
+        "pl": {
+            "changeset": "7d8199c5ea371ef40b09d369eff9b7fb728cec2a"
+        },
+        "pt-BR": {
+            "changeset": "7d8199c5ea371ef40b09d369eff9b7fb728cec2a"
+        },
+        "pt-PT": {
+            "changeset": "7d8199c5ea371ef40b09d369eff9b7fb728cec2a"
+        },
+        "rm": {
+            "changeset": "7d8199c5ea371ef40b09d369eff9b7fb728cec2a"
+        },
+        "ro": {
+            "changeset": "7d8199c5ea371ef40b09d369eff9b7fb728cec2a"
+        },
+        "ru": {
+            "changeset": "7d8199c5ea371ef40b09d369eff9b7fb728cec2a"
+        },
+        "sat": {
+            "changeset": "7d8199c5ea371ef40b09d369eff9b7fb728cec2a"
+        },
+        "sc": {
+            "changeset": "7d8199c5ea371ef40b09d369eff9b7fb728cec2a"
+        },
+        "sco": {
+            "changeset": "7d8199c5ea371ef40b09d369eff9b7fb728cec2a"
+        },
+        "si": {
+            "changeset": "7d8199c5ea371ef40b09d369eff9b7fb728cec2a"
+        },
+        "sk": {
+            "changeset": "7d8199c5ea371ef40b09d369eff9b7fb728cec2a"
+        },
+        "skr": {
+            "changeset": "7d8199c5ea371ef40b09d369eff9b7fb728cec2a"
+        },
+        "sl": {
+            "changeset": "7d8199c5ea371ef40b09d369eff9b7fb728cec2a"
+        },
+        "son": {
+            "changeset": "7d8199c5ea371ef40b09d369eff9b7fb728cec2a"
+        },
+        "sq": {
+            "changeset": "7d8199c5ea371ef40b09d369eff9b7fb728cec2a"
+        },
+        "sr": {
+            "changeset": "7d8199c5ea371ef40b09d369eff9b7fb728cec2a"
+        },
+        "sv-SE": {
+            "changeset": "7d8199c5ea371ef40b09d369eff9b7fb728cec2a"
+        },
+        "szl": {
+            "changeset": "7d8199c5ea371ef40b09d369eff9b7fb728cec2a"
+        },
+        "ta": {
+            "changeset": "7d8199c5ea371ef40b09d369eff9b7fb728cec2a"
+        },
+        "te": {
+            "changeset": "7d8199c5ea371ef40b09d369eff9b7fb728cec2a"
+        },
+        "tg": {
+            "changeset": "7d8199c5ea371ef40b09d369eff9b7fb728cec2a"
+        },
+        "th": {
+            "changeset": "7d8199c5ea371ef40b09d369eff9b7fb728cec2a"
+        },
+        "tl": {
+            "changeset": "7d8199c5ea371ef40b09d369eff9b7fb728cec2a"
+        },
+        "tr": {
+            "changeset": "7d8199c5ea371ef40b09d369eff9b7fb728cec2a"
+        },
+        "trs": {
+            "changeset": "7d8199c5ea371ef40b09d369eff9b7fb728cec2a"
+        },
+        "uk": {
+            "changeset": "7d8199c5ea371ef40b09d369eff9b7fb728cec2a"
+        },
+        "ur": {
+            "changeset": "7d8199c5ea371ef40b09d369eff9b7fb728cec2a"
+        },
+        "uz": {
+            "changeset": "7d8199c5ea371ef40b09d369eff9b7fb728cec2a"
+        },
+        "vi": {
+            "changeset": "7d8199c5ea371ef40b09d369eff9b7fb728cec2a"
+        },
+        "xh": {
+            "changeset": "7d8199c5ea371ef40b09d369eff9b7fb728cec2a"
+        },
+        "zh-CN": {
+            "changeset": "7d8199c5ea371ef40b09d369eff9b7fb728cec2a"
+        },
+        "zh-TW": {
+            "changeset": "7d8199c5ea371ef40b09d369eff9b7fb728cec2a"
+        }
+    },
+    "name": "Firefox-163.0b1-build2",
+    "shippedAt": "2026-12-07T21:15:29.424770+00:00",
+    "submittedAt": "2026-12-07T15:12:12.516673+00:00"
+}
