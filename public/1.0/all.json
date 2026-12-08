@@ -42498,6 +42498,15 @@
             "product": "thunderbird",
             "version": "161.0b4"
         },
+        "thunderbird-162.0": {
+            "build_number": 1,
+            "category": "major",
+            "date": "2026-12-08",
+            "description": null,
+            "is_security_driven": false,
+            "product": "thunderbird",
+            "version": "162.0"
+        },
         "thunderbird-162.0b1": {
             "build_number": 1,
             "category": "dev",
