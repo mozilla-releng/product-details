@@ -1,0 +1,1330 @@
+{
+    "af": {
+        "first_release": {
+            "beta": {
+                "build_number": 1,
+                "version": "109.0b4"
+            },
+            "esr": {
+                "build_number": 2,
+                "version": "115.16.0esr"
+            },
+            "nightly": {
+                "buildid": "20250523100150",
+                "version": "140.0a1"
+            },
+            "release": {
+                "build_number": 3,
+                "version": "78.0"
+            }
+        }
+    },
+    "ar": {
+        "first_release": {
+            "beta": {
+                "build_number": 1,
+                "version": "109.0b4"
+            },
+            "esr": {
+                "build_number": 1,
+                "version": "17.0.2esr"
+            },
+            "nightly": {
+                "buildid": "20250523100150",
+                "version": "140.0a1"
+            },
+            "release": {
+                "build_number": 1,
+                "version": "17.0.2"
+            }
+        }
+    },
+    "ast": {
+        "first_release": {
+            "beta": {
+                "build_number": 1,
+                "version": "109.0b4"
+            },
+            "esr": {
+                "build_number": 1,
+                "version": "17.0.2esr"
+            },
+            "nightly": {
+                "buildid": "20250523100150",
+                "version": "140.0a1"
+            },
+            "release": {
+                "build_number": 1,
+                "version": "17.0.2"
+            }
+        }
+    },
+    "be": {
+        "first_release": {
+            "beta": {
+                "build_number": 1,
+                "version": "109.0b4"
+            },
+            "esr": {
+                "build_number": 1,
+                "version": "17.0.2esr"
+            },
+            "nightly": {
+                "buildid": "20250523100150",
+                "version": "140.0a1"
+            },
+            "release": {
+                "build_number": 1,
+                "version": "17.0.2"
+            }
+        }
+    },
+    "bg": {
+        "first_release": {
+            "beta": {
+                "build_number": 1,
+                "version": "109.0b4"
+            },
+            "esr": {
+                "build_number": 1,
+                "version": "17.0.2esr"
+            },
+            "nightly": {
+                "buildid": "20250523100150",
+                "version": "140.0a1"
+            },
+            "release": {
+                "build_number": 1,
+                "version": "17.0.2"
+            }
+        }
+    },
+    "br": {
+        "first_release": {
+            "beta": {
+                "build_number": 1,
+                "version": "109.0b4"
+            },
+            "esr": {
+                "build_number": 1,
+                "version": "17.0.2esr"
+            },
+            "nightly": {
+                "buildid": "20250523100150",
+                "version": "140.0a1"
+            },
+            "release": {
+                "build_number": 1,
+                "version": "17.0.2"
+            }
+        }
+    },
+    "ca": {
+        "first_release": {
+            "beta": {
+                "build_number": 1,
+                "version": "109.0b4"
+            },
+            "esr": {
+                "build_number": 1,
+                "version": "17.0.2esr"
+            },
+            "nightly": {
+                "buildid": "20250523100150",
+                "version": "140.0a1"
+            },
+            "release": {
+                "build_number": 1,
+                "version": "17.0.2"
+            }
+        }
+    },
+    "cak": {
+        "first_release": {
+            "beta": {
+                "build_number": 1,
+                "version": "109.0b4"
+            },
+            "esr": {
+                "build_number": 2,
+                "version": "115.16.0esr"
+            },
+            "nightly": {
+                "buildid": "20250523100150",
+                "version": "140.0a1"
+            },
+            "release": {
+                "build_number": 6,
+                "version": "68.0"
+            }
+        }
+    },
+    "cs": {
+        "first_release": {
+            "beta": {
+                "build_number": 1,
+                "version": "109.0b4"
+            },
+            "esr": {
+                "build_number": 1,
+                "version": "17.0.2esr"
+            },
+            "nightly": {
+                "buildid": "20250523100150",
+                "version": "140.0a1"
+            },
+            "release": {
+                "build_number": 1,
+                "version": "17.0.2"
+            }
+        }
+    },
+    "cy": {
+        "first_release": {
+            "beta": {
+                "build_number": 1,
+                "version": "109.0b4"
+            },
+            "esr": {
+                "build_number": 2,
+                "version": "115.16.0esr"
+            },
+            "nightly": {
+                "buildid": "20250523100150",
+                "version": "140.0a1"
+            },
+            "release": {
+                "build_number": 1,
+                "version": "38.0.1"
+            }
+        }
+    },
+    "da": {
+        "first_release": {
+            "beta": {
+                "build_number": 1,
+                "version": "109.0b4"
+            },
+            "esr": {
+                "build_number": 1,
+                "version": "17.0.2esr"
+            },
+            "nightly": {
+                "buildid": "20250523100150",
+                "version": "140.0a1"
+            },
+            "release": {
+                "build_number": 1,
+                "version": "17.0.2"
+            }
+        }
+    },
+    "de": {
+        "first_release": {
+            "beta": {
+                "build_number": 1,
+                "version": "109.0b4"
+            },
+            "esr": {
+                "build_number": 1,
+                "version": "17.0.2esr"
+            },
+            "nightly": {
+                "buildid": "20250523100150",
+                "version": "140.0a1"
+            },
+            "release": {
+                "build_number": 1,
+                "version": "17.0.2"
+            }
+        }
+    },
+    "dsb": {
+        "first_release": {
+            "beta": {
+                "build_number": 1,
+                "version": "109.0b4"
+            },
+            "esr": {
+                "build_number": 2,
+                "version": "115.16.0esr"
+            },
+            "nightly": {
+                "buildid": "20250523100150",
+                "version": "140.0a1"
+            },
+            "release": {
+                "build_number": 1,
+                "version": "38.0.1"
+            }
+        }
+    },
+    "el": {
+        "first_release": {
+            "beta": {
+                "build_number": 1,
+                "version": "109.0b4"
+            },
+            "esr": {
+                "build_number": 1,
+                "version": "17.0.2esr"
+            },
+            "nightly": {
+                "buildid": "20250523100150",
+                "version": "140.0a1"
+            },
+            "release": {
+                "build_number": 1,
+                "version": "17.0.2"
+            }
+        }
+    },
+    "en-CA": {
+        "first_release": {
+            "beta": {
+                "build_number": 1,
+                "version": "109.0b4"
+            },
+            "esr": {
+                "build_number": 2,
+                "version": "115.16.0esr"
+            },
+            "nightly": {
+                "buildid": "20250523100150",
+                "version": "140.0a1"
+            },
+            "release": {
+                "build_number": 3,
+                "version": "78.0"
+            }
+        }
+    },
+    "en-GB": {
+        "first_release": {
+            "beta": {
+                "build_number": 1,
+                "version": "109.0b4"
+            },
+            "esr": {
+                "build_number": 1,
+                "version": "17.0.2esr"
+            },
+            "nightly": {
+                "buildid": "20250523100150",
+                "version": "140.0a1"
+            },
+            "release": {
+                "build_number": 1,
+                "version": "17.0.2"
+            }
+        }
+    },
+    "es-AR": {
+        "first_release": {
+            "beta": {
+                "build_number": 1,
+                "version": "109.0b4"
+            },
+            "esr": {
+                "build_number": 1,
+                "version": "17.0.2esr"
+            },
+            "nightly": {
+                "buildid": "20250523100150",
+                "version": "140.0a1"
+            },
+            "release": {
+                "build_number": 1,
+                "version": "17.0.2"
+            }
+        }
+    },
+    "es-ES": {
+        "first_release": {
+            "beta": {
+                "build_number": 1,
+                "version": "109.0b4"
+            },
+            "esr": {
+                "build_number": 1,
+                "version": "17.0.2esr"
+            },
+            "nightly": {
+                "buildid": "20250523100150",
+                "version": "140.0a1"
+            },
+            "release": {
+                "build_number": 1,
+                "version": "17.0.2"
+            }
+        }
+    },
+    "es-MX": {
+        "first_release": {
+            "beta": {
+                "build_number": 1,
+                "version": "109.0b4"
+            },
+            "esr": {
+                "build_number": 2,
+                "version": "115.16.0esr"
+            },
+            "nightly": {
+                "buildid": "20250523100150",
+                "version": "140.0a1"
+            },
+            "release": {
+                "build_number": 2,
+                "version": "102.0"
+            }
+        }
+    },
+    "et": {
+        "first_release": {
+            "beta": {
+                "build_number": 1,
+                "version": "109.0b4"
+            },
+            "esr": {
+                "build_number": 1,
+                "version": "17.0.2esr"
+            },
+            "nightly": {
+                "buildid": "20250523100150",
+                "version": "140.0a1"
+            },
+            "release": {
+                "build_number": 1,
+                "version": "17.0.2"
+            }
+        }
+    },
+    "eu": {
+        "first_release": {
+            "beta": {
+                "build_number": 1,
+                "version": "109.0b4"
+            },
+            "esr": {
+                "build_number": 1,
+                "version": "17.0.2esr"
+            },
+            "nightly": {
+                "buildid": "20250523100150",
+                "version": "140.0a1"
+            },
+            "release": {
+                "build_number": 1,
+                "version": "17.0.2"
+            }
+        }
+    },
+    "fi": {
+        "first_release": {
+            "beta": {
+                "build_number": 1,
+                "version": "109.0b4"
+            },
+            "esr": {
+                "build_number": 1,
+                "version": "17.0.2esr"
+            },
+            "nightly": {
+                "buildid": "20250523100150",
+                "version": "140.0a1"
+            },
+            "release": {
+                "build_number": 1,
+                "version": "17.0.2"
+            }
+        }
+    },
+    "fr": {
+        "first_release": {
+            "beta": {
+                "build_number": 1,
+                "version": "109.0b4"
+            },
+            "esr": {
+                "build_number": 1,
+                "version": "17.0.2esr"
+            },
+            "nightly": {
+                "buildid": "20250523100150",
+                "version": "140.0a1"
+            },
+            "release": {
+                "build_number": 1,
+                "version": "17.0.2"
+            }
+        }
+    },
+    "fy-NL": {
+        "first_release": {
+            "beta": {
+                "build_number": 1,
+                "version": "109.0b4"
+            },
+            "esr": {
+                "build_number": 1,
+                "version": "17.0.2esr"
+            },
+            "nightly": {
+                "buildid": "20250523100150",
+                "version": "140.0a1"
+            },
+            "release": {
+                "build_number": 1,
+                "version": "17.0.2"
+            }
+        }
+    },
+    "ga-IE": {
+        "first_release": {
+            "beta": {
+                "build_number": 1,
+                "version": "109.0b4"
+            },
+            "esr": {
+                "build_number": 1,
+                "version": "17.0.2esr"
+            },
+            "nightly": {
+                "buildid": "20250523100150",
+                "version": "140.0a1"
+            },
+            "release": {
+                "build_number": 1,
+                "version": "17.0.2"
+            }
+        }
+    },
+    "gd": {
+        "first_release": {
+            "beta": {
+                "build_number": 1,
+                "version": "109.0b4"
+            },
+            "esr": {
+                "build_number": 1,
+                "version": "17.0.2esr"
+            },
+            "nightly": {
+                "buildid": "20250523100150",
+                "version": "140.0a1"
+            },
+            "release": {
+                "build_number": 1,
+                "version": "17.0.2"
+            }
+        }
+    },
+    "gl": {
+        "first_release": {
+            "beta": {
+                "build_number": 1,
+                "version": "109.0b4"
+            },
+            "esr": {
+                "build_number": 1,
+                "version": "17.0.2esr"
+            },
+            "nightly": {
+                "buildid": "20250523100150",
+                "version": "140.0a1"
+            },
+            "release": {
+                "build_number": 1,
+                "version": "17.0.2"
+            }
+        }
+    },
+    "he": {
+        "first_release": {
+            "beta": {
+                "build_number": 1,
+                "version": "109.0b4"
+            },
+            "esr": {
+                "build_number": 1,
+                "version": "17.0.2esr"
+            },
+            "nightly": {
+                "buildid": "20250523100150",
+                "version": "140.0a1"
+            },
+            "release": {
+                "build_number": 1,
+                "version": "17.0.2"
+            }
+        }
+    },
+    "hr": {
+        "first_release": {
+            "beta": {
+                "build_number": 1,
+                "version": "109.0b4"
+            },
+            "esr": {
+                "build_number": 1,
+                "version": "17.0.2esr"
+            },
+            "nightly": {
+                "buildid": "20250523100150",
+                "version": "140.0a1"
+            },
+            "release": {
+                "build_number": 1,
+                "version": "17.0.2"
+            }
+        }
+    },
+    "hsb": {
+        "first_release": {
+            "beta": {
+                "build_number": 1,
+                "version": "109.0b4"
+            },
+            "esr": {
+                "build_number": 2,
+                "version": "115.16.0esr"
+            },
+            "nightly": {
+                "buildid": "20250523100150",
+                "version": "140.0a1"
+            },
+            "release": {
+                "build_number": 1,
+                "version": "38.0.1"
+            }
+        }
+    },
+    "hu": {
+        "first_release": {
+            "beta": {
+                "build_number": 1,
+                "version": "109.0b4"
+            },
+            "esr": {
+                "build_number": 1,
+                "version": "17.0.2esr"
+            },
+            "nightly": {
+                "buildid": "20250523100150",
+                "version": "140.0a1"
+            },
+            "release": {
+                "build_number": 1,
+                "version": "17.0.2"
+            }
+        }
+    },
+    "hy-AM": {
+        "first_release": {
+            "beta": {
+                "build_number": 1,
+                "version": "109.0b4"
+            },
+            "esr": {
+                "build_number": 1,
+                "version": "17.0.2esr"
+            },
+            "nightly": {
+                "buildid": "20250523100150",
+                "version": "140.0a1"
+            },
+            "release": {
+                "build_number": 1,
+                "version": "17.0.2"
+            }
+        }
+    },
+    "id": {
+        "first_release": {
+            "beta": {
+                "build_number": 1,
+                "version": "109.0b4"
+            },
+            "esr": {
+                "build_number": 1,
+                "version": "17.0.2esr"
+            },
+            "nightly": {
+                "buildid": "20250523100150",
+                "version": "140.0a1"
+            },
+            "release": {
+                "build_number": 1,
+                "version": "17.0.2"
+            }
+        }
+    },
+    "is": {
+        "first_release": {
+            "beta": {
+                "build_number": 1,
+                "version": "109.0b4"
+            },
+            "esr": {
+                "build_number": 1,
+                "version": "17.0.2esr"
+            },
+            "nightly": {
+                "buildid": "20250523100150",
+                "version": "140.0a1"
+            },
+            "release": {
+                "build_number": 1,
+                "version": "17.0.2"
+            }
+        }
+    },
+    "it": {
+        "first_release": {
+            "beta": {
+                "build_number": 1,
+                "version": "109.0b4"
+            },
+            "esr": {
+                "build_number": 1,
+                "version": "17.0.2esr"
+            },
+            "nightly": {
+                "buildid": "20250523100150",
+                "version": "140.0a1"
+            },
+            "release": {
+                "build_number": 1,
+                "version": "17.0.2"
+            }
+        }
+    },
+    "ja": {
+        "first_release": {
+            "beta": {
+                "build_number": 1,
+                "version": "109.0b4"
+            },
+            "esr": {
+                "build_number": 1,
+                "version": "17.0.2esr"
+            },
+            "nightly": {
+                "buildid": "20250523100150",
+                "version": "140.0a1"
+            },
+            "release": {
+                "build_number": 1,
+                "version": "17.0.2"
+            }
+        }
+    },
+    "ja-JP-mac": {
+        "first_release": {
+            "beta": {
+                "build_number": 1,
+                "version": "109.0b4"
+            },
+            "esr": {
+                "build_number": 1,
+                "version": "17.0.2esr"
+            },
+            "nightly": {
+                "buildid": "20250523100150",
+                "version": "140.0a1"
+            },
+            "release": {
+                "build_number": 1,
+                "version": "17.0.2"
+            }
+        }
+    },
+    "ka": {
+        "first_release": {
+            "beta": {
+                "build_number": 1,
+                "version": "109.0b4"
+            },
+            "esr": {
+                "build_number": 2,
+                "version": "115.16.0esr"
+            },
+            "nightly": {
+                "buildid": "20250523100150",
+                "version": "140.0a1"
+            },
+            "release": {
+                "build_number": 6,
+                "version": "68.0"
+            }
+        }
+    },
+    "kab": {
+        "first_release": {
+            "beta": {
+                "build_number": 1,
+                "version": "109.0b4"
+            },
+            "esr": {
+                "build_number": 2,
+                "version": "115.16.0esr"
+            },
+            "nightly": {
+                "buildid": "20250523100150",
+                "version": "140.0a1"
+            },
+            "release": {
+                "build_number": 4,
+                "version": "52.0"
+            }
+        }
+    },
+    "kk": {
+        "first_release": {
+            "beta": {
+                "build_number": 1,
+                "version": "109.0b4"
+            },
+            "esr": {
+                "build_number": 2,
+                "version": "115.16.0esr"
+            },
+            "nightly": {
+                "buildid": "20250523100150",
+                "version": "140.0a1"
+            },
+            "release": {
+                "build_number": 4,
+                "version": "60.0"
+            }
+        }
+    },
+    "ko": {
+        "first_release": {
+            "beta": {
+                "build_number": 1,
+                "version": "109.0b4"
+            },
+            "esr": {
+                "build_number": 1,
+                "version": "17.0.2esr"
+            },
+            "nightly": {
+                "buildid": "20250523100150",
+                "version": "140.0a1"
+            },
+            "release": {
+                "build_number": 1,
+                "version": "17.0.2"
+            }
+        }
+    },
+    "lt": {
+        "first_release": {
+            "beta": {
+                "build_number": 1,
+                "version": "109.0b4"
+            },
+            "esr": {
+                "build_number": 1,
+                "version": "17.0.2esr"
+            },
+            "nightly": {
+                "buildid": "20250523100150",
+                "version": "140.0a1"
+            },
+            "release": {
+                "build_number": 1,
+                "version": "17.0.2"
+            }
+        }
+    },
+    "lv": {
+        "first_release": {
+            "beta": {
+                "build_number": 1,
+                "version": "109.0b4"
+            },
+            "esr": {
+                "build_number": 2,
+                "version": "115.16.0esr"
+            },
+            "nightly": {
+                "buildid": "20250523100150",
+                "version": "140.0a1"
+            },
+            "release": {
+                "build_number": 1,
+                "version": "91.0"
+            }
+        }
+    },
+    "mk": {
+        "first_release": {
+            "nightly": {
+                "buildid": "20250523100150",
+                "version": "140.0a1"
+            }
+        }
+    },
+    "ms": {
+        "first_release": {
+            "beta": {
+                "build_number": 1,
+                "version": "109.0b4"
+            },
+            "esr": {
+                "build_number": 2,
+                "version": "115.16.0esr"
+            },
+            "nightly": {
+                "buildid": "20250523100150",
+                "version": "140.0a1"
+            },
+            "release": {
+                "build_number": 4,
+                "version": "60.0"
+            }
+        }
+    },
+    "nb-NO": {
+        "first_release": {
+            "beta": {
+                "build_number": 1,
+                "version": "109.0b4"
+            },
+            "esr": {
+                "build_number": 1,
+                "version": "17.0.2esr"
+            },
+            "nightly": {
+                "buildid": "20250523100150",
+                "version": "140.0a1"
+            },
+            "release": {
+                "build_number": 1,
+                "version": "17.0.2"
+            }
+        }
+    },
+    "nl": {
+        "first_release": {
+            "beta": {
+                "build_number": 1,
+                "version": "109.0b4"
+            },
+            "esr": {
+                "build_number": 1,
+                "version": "17.0.2esr"
+            },
+            "nightly": {
+                "buildid": "20250523100150",
+                "version": "140.0a1"
+            },
+            "release": {
+                "build_number": 1,
+                "version": "17.0.2"
+            }
+        }
+    },
+    "nn-NO": {
+        "first_release": {
+            "beta": {
+                "build_number": 1,
+                "version": "109.0b4"
+            },
+            "esr": {
+                "build_number": 1,
+                "version": "17.0.2esr"
+            },
+            "nightly": {
+                "buildid": "20250523100150",
+                "version": "140.0a1"
+            },
+            "release": {
+                "build_number": 1,
+                "version": "17.0.2"
+            }
+        }
+    },
+    "pa-IN": {
+        "first_release": {
+            "beta": {
+                "build_number": 1,
+                "version": "109.0b4"
+            },
+            "esr": {
+                "build_number": 1,
+                "version": "17.0.2esr"
+            },
+            "nightly": {
+                "buildid": "20250523100150",
+                "version": "140.0a1"
+            },
+            "release": {
+                "build_number": 3,
+                "version": "78.0"
+            }
+        }
+    },
+    "pl": {
+        "first_release": {
+            "beta": {
+                "build_number": 1,
+                "version": "109.0b4"
+            },
+            "esr": {
+                "build_number": 1,
+                "version": "17.0.2esr"
+            },
+            "nightly": {
+                "buildid": "20250523100150",
+                "version": "140.0a1"
+            },
+            "release": {
+                "build_number": 1,
+                "version": "17.0.2"
+            }
+        }
+    },
+    "pt-BR": {
+        "first_release": {
+            "beta": {
+                "build_number": 1,
+                "version": "109.0b4"
+            },
+            "esr": {
+                "build_number": 1,
+                "version": "17.0.2esr"
+            },
+            "nightly": {
+                "buildid": "20250523100150",
+                "version": "140.0a1"
+            },
+            "release": {
+                "build_number": 1,
+                "version": "17.0.2"
+            }
+        }
+    },
+    "pt-PT": {
+        "first_release": {
+            "beta": {
+                "build_number": 1,
+                "version": "109.0b4"
+            },
+            "esr": {
+                "build_number": 1,
+                "version": "17.0.2esr"
+            },
+            "nightly": {
+                "buildid": "20250523100150",
+                "version": "140.0a1"
+            },
+            "release": {
+                "build_number": 1,
+                "version": "17.0.2"
+            }
+        }
+    },
+    "rm": {
+        "first_release": {
+            "beta": {
+                "build_number": 1,
+                "version": "109.0b4"
+            },
+            "esr": {
+                "build_number": 1,
+                "version": "17.0.2esr"
+            },
+            "nightly": {
+                "buildid": "20250523100150",
+                "version": "140.0a1"
+            },
+            "release": {
+                "build_number": 1,
+                "version": "17.0.2"
+            }
+        }
+    },
+    "ro": {
+        "first_release": {
+            "beta": {
+                "build_number": 1,
+                "version": "109.0b4"
+            },
+            "esr": {
+                "build_number": 1,
+                "version": "17.0.2esr"
+            },
+            "nightly": {
+                "buildid": "20250523100150",
+                "version": "140.0a1"
+            },
+            "release": {
+                "build_number": 1,
+                "version": "17.0.2"
+            }
+        }
+    },
+    "ru": {
+        "first_release": {
+            "beta": {
+                "build_number": 1,
+                "version": "109.0b4"
+            },
+            "esr": {
+                "build_number": 1,
+                "version": "17.0.2esr"
+            },
+            "nightly": {
+                "buildid": "20250523100150",
+                "version": "140.0a1"
+            },
+            "release": {
+                "build_number": 1,
+                "version": "17.0.2"
+            }
+        }
+    },
+    "sk": {
+        "first_release": {
+            "beta": {
+                "build_number": 1,
+                "version": "109.0b4"
+            },
+            "esr": {
+                "build_number": 1,
+                "version": "17.0.2esr"
+            },
+            "nightly": {
+                "buildid": "20250523100150",
+                "version": "140.0a1"
+            },
+            "release": {
+                "build_number": 1,
+                "version": "17.0.2"
+            }
+        }
+    },
+    "sl": {
+        "first_release": {
+            "beta": {
+                "build_number": 1,
+                "version": "109.0b4"
+            },
+            "esr": {
+                "build_number": 1,
+                "version": "17.0.2esr"
+            },
+            "nightly": {
+                "buildid": "20250523100150",
+                "version": "140.0a1"
+            },
+            "release": {
+                "build_number": 1,
+                "version": "17.0.2"
+            }
+        }
+    },
+    "sq": {
+        "first_release": {
+            "beta": {
+                "build_number": 1,
+                "version": "109.0b4"
+            },
+            "esr": {
+                "build_number": 1,
+                "version": "17.0.2esr"
+            },
+            "nightly": {
+                "buildid": "20250523100150",
+                "version": "140.0a1"
+            },
+            "release": {
+                "build_number": 1,
+                "version": "17.0.2"
+            }
+        }
+    },
+    "sr": {
+        "first_release": {
+            "beta": {
+                "build_number": 1,
+                "version": "109.0b4"
+            },
+            "esr": {
+                "build_number": 1,
+                "version": "17.0.2esr"
+            },
+            "nightly": {
+                "buildid": "20250523100150",
+                "version": "140.0a1"
+            },
+            "release": {
+                "build_number": 1,
+                "version": "17.0.2"
+            }
+        }
+    },
+    "sv-SE": {
+        "first_release": {
+            "beta": {
+                "build_number": 1,
+                "version": "109.0b4"
+            },
+            "esr": {
+                "build_number": 1,
+                "version": "17.0.2esr"
+            },
+            "nightly": {
+                "buildid": "20250523100150",
+                "version": "140.0a1"
+            },
+            "release": {
+                "build_number": 1,
+                "version": "17.0.2"
+            }
+        }
+    },
+    "th": {
+        "first_release": {
+            "beta": {
+                "build_number": 1,
+                "version": "109.0b4"
+            },
+            "esr": {
+                "build_number": 2,
+                "version": "115.16.0esr"
+            },
+            "nightly": {
+                "buildid": "20250523100150",
+                "version": "140.0a1"
+            },
+            "release": {
+                "build_number": 3,
+                "version": "78.0"
+            }
+        }
+    },
+    "tr": {
+        "first_release": {
+            "beta": {
+                "build_number": 1,
+                "version": "109.0b4"
+            },
+            "esr": {
+                "build_number": 1,
+                "version": "17.0.2esr"
+            },
+            "nightly": {
+                "buildid": "20250523100150",
+                "version": "140.0a1"
+            },
+            "release": {
+                "build_number": 1,
+                "version": "17.0.2"
+            }
+        }
+    },
+    "uk": {
+        "first_release": {
+            "beta": {
+                "build_number": 1,
+                "version": "109.0b4"
+            },
+            "esr": {
+                "build_number": 1,
+                "version": "17.0.2esr"
+            },
+            "nightly": {
+                "buildid": "20250523100150",
+                "version": "140.0a1"
+            },
+            "release": {
+                "build_number": 1,
+                "version": "17.0.2"
+            }
+        }
+    },
+    "uz": {
+        "first_release": {
+            "beta": {
+                "build_number": 1,
+                "version": "109.0b4"
+            },
+            "esr": {
+                "build_number": 2,
+                "version": "115.16.0esr"
+            },
+            "nightly": {
+                "buildid": "20250523100150",
+                "version": "140.0a1"
+            },
+            "release": {
+                "build_number": 6,
+                "version": "68.0"
+            }
+        }
+    },
+    "vi": {
+        "first_release": {
+            "beta": {
+                "build_number": 1,
+                "version": "109.0b4"
+            },
+            "esr": {
+                "build_number": 1,
+                "version": "17.0.2esr"
+            },
+            "nightly": {
+                "buildid": "20250523100150",
+                "version": "140.0a1"
+            },
+            "release": {
+                "build_number": 1,
+                "version": "17.0.2"
+            }
+        }
+    },
+    "zh-CN": {
+        "first_release": {
+            "beta": {
+                "build_number": 1,
+                "version": "109.0b4"
+            },
+            "esr": {
+                "build_number": 1,
+                "version": "17.0.2esr"
+            },
+            "nightly": {
+                "buildid": "20250523100150",
+                "version": "140.0a1"
+            },
+            "release": {
+                "build_number": 1,
+                "version": "17.0.2"
+            }
+        }
+    },
+    "zh-TW": {
+        "first_release": {
+            "beta": {
+                "build_number": 1,
+                "version": "109.0b4"
+            },
+            "esr": {
+                "build_number": 1,
+                "version": "17.0.2esr"
+            },
+            "nightly": {
+                "buildid": "20250523100150",
+                "version": "140.0a1"
+            },
+            "release": {
+                "build_number": 1,
+                "version": "17.0.2"
+            }
+        }
+    }
+}
