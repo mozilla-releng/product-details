@@ -42624,6 +42624,15 @@
             "product": "thunderbird",
             "version": "163.0b2"
         },
+        "thunderbird-163.0b3": {
+            "build_number": 1,
+            "category": "dev",
+            "date": "2026-12-14",
+            "description": null,
+            "is_security_driven": false,
+            "product": "thunderbird",
+            "version": "163.0b3"
+        },
         "thunderbird-17.0": {
             "build_number": 1,
             "category": "major",
