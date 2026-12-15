@@ -12294,6 +12294,15 @@
             "product": "firefox-android",
             "version": "162.0"
         },
+        "firefox-android-162.0.1": {
+            "build_number": 1,
+            "category": "stability",
+            "date": "2026-12-15",
+            "description": null,
+            "is_security_driven": false,
+            "product": "firefox-android",
+            "version": "162.0.1"
+        },
         "firefox-android-162.0b1": {
             "build_number": 2,
             "category": "dev",
